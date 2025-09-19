@@ -1,0 +1,143 @@
+/* Resetando estilo para garantir consistência entre navegadores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo geral da página */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f7fa;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container principal */
+.container {
+    width: 100%;
+    max-width: 960px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+/* Cabeçalho */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #0077b6;
+    font-weight: 600;
+}
+
+/* Seções do app */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+section {
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #0077b6;
+    padding-bottom: 8px;
+}
+
+/* Inputs e botões */
+input, button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #333;
+    background-color: #fff;
+}
+
+input:focus, button:focus {
+    border-color: #0077b6;
+    outline: none;
+}
+
+button {
+    background-color: #0077b6;
+    color: white;
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #005f80;
+}
+
+/* Estilo da lista de habilidades */
+ul {
+    list-style-type: none;
+    margin-top: 10px;
+    padding-left: 0;
+}
+
+ul li {
+    background-color: #e0f7fa;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 8px;
+}
+
+/* Grupo de inputs (habilidades) */
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.input-group input {
+    flex: 1;
+}
+
+.input-group button {
+    flex: 0;
+    min-width: 120px;
+}
+
+/* Pré-visualização */
+.preview {
+    padding: 15px;
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    min-height: 100px;
+    text-align: center;
+}
+
+#exportar {
+    margin-top: 20px;
+    background-color: #2d3748;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#exportar:hover {
+    background-color: #4a5568;
+}
+
+
